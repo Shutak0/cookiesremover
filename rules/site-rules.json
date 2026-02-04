@@ -1,0 +1,52 @@
+{
+  "youtube.com": {
+    "banner": "#consent-bump, ytd-consent-bump-v2-lightbox, .ytd-consent-bump-v2-lightbox",
+    "reject": "button[aria-label*='Reject' i], button[aria-label*='Отклонить' i], .eom-button-row button:first-child",
+    "accept": "button[aria-label*='Accept' i], button[aria-label*='Принять' i], .eom-button-row button:last-child"
+  },
+  "www.youtube.com": {
+    "banner": "#consent-bump, ytd-consent-bump-v2-lightbox, .ytd-consent-bump-v2-lightbox",
+    "reject": "button[aria-label*='Reject' i], button[aria-label*='Отклонить' i], .eom-button-row button:first-child",
+    "accept": "button[aria-label*='Accept' i], button[aria-label*='Принять' i], .eom-button-row button:last-child"
+  },
+  "google.com": {
+    "banner": "div[role='dialog'][aria-modal='true']",
+    "reject": "",
+    "accept": ""
+  },
+  "www.google.com": {
+    "banner": "div[role='dialog'][aria-modal='true']",
+    "reject": "",
+    "accept": ""
+  },
+  "blogger.com": {
+    "banner": "#cookieChoiceInfo, .cookie-choices-info",
+    "close": "#cookieChoiceDismiss, .cookie-choices-button"
+  },
+  "blogspot.com": {
+    "banner": "#cookieChoiceInfo, .cookie-choices-info",
+    "close": "#cookieChoiceDismiss, .cookie-choices-button"
+  },
+  "chatgpt.com": {
+    "banner": ""
+  },
+  "chat.openai.com": {
+    "banner": ""
+  },
+  "nic.ua": {
+    "banner": ".cookie-alert",
+    "accept": "#accept-privacy-policy, .cookie-alert__btn"
+  },
+  "reddit.com": {
+    "banner": "[data-testid='cookie-banner']",
+    "reject": "button:contains('Reject'), button:contains('Отклонить')"
+  },
+  "amazon.com": {
+    "banner": "#sp-cc",
+    "accept": "#sp-cc-accept"
+  },
+  "wikipedia.org": {
+    "banner": ".banner-container",
+    "close": ".banner-close"
+  }
+}

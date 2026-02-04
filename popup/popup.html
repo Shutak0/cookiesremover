@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cookie Consent Handler</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <header>
+      <h1>Cookie Consent Handler</h1>
+      <p class="subtitle">Автоматическое закрытие cookie баннеров</p>
+    </header>
+
+    <section class="stats">
+      <div class="stat-item">
+        <span class="stat-number" id="totalBanners">0</span>
+        <span class="stat-label">Баннеров закрыто</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" id="clicksSaved">0</span>
+        <span class="stat-label">Кликов сохранено</span>
+      </div>
+    </section>
+
+    <section class="settings">
+      <div class="setting-item">
+        <label class="toggle">
+          <input type="checkbox" id="enabledToggle" checked>
+          <span class="toggle-slider"></span>
+        </label>
+        <span class="setting-label">Включить расширение</span>
+      </div>
+
+      <div class="setting-item">
+        <label for="modeSelect">Режим работы:</label>
+        <select id="modeSelect">
+          <option value="reject">Отклонять все (приватность)</option>
+          <option value="accept">Принимать все (удобство)</option>
+          <option value="minimal">Только необходимые</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="whitelist">
+      <h3>Исключения (whitelist)</h3>
+      <input type="text" id="whitelistInput" placeholder="example.com">
+      <button id="addWhitelist">Добавить</button>
+      <ul id="whitelistList"></ul>
+    </section>
+
+    <footer>
+      <button id="resetStats" class="btn-secondary">Сбросить статистику</button>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
